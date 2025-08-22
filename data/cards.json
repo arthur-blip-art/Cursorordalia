@@ -1,0 +1,470 @@
+[
+  {
+    "name": "Le Bateleur",
+    "meaning": "Nouveau départ, créativité, opportunités, habileté manuelle, début d'un projet",
+    "type": "major",
+    "image_path": "bateleur.jpg"
+  },
+  {
+    "name": "La Papesse",
+    "meaning": "Intuition, sagesse, mystère, connaissance cachée, méditation",
+    "type": "major",
+    "image_path": "papesse.jpg"
+  },
+  {
+    "name": "L'Impératrice",
+    "meaning": "Fécondité, abondance, créativité, maternité, nature, prospérité",
+    "type": "major",
+    "image_path": "imperatrice.jpg"
+  },
+  {
+    "name": "L'Empereur",
+    "meaning": "Autorité, structure, leadership, stabilité, protection, organisation",
+    "type": "major",
+    "image_path": "empereur.jpg"
+  },
+  {
+    "name": "Le Pape",
+    "meaning": "Spiritualité, tradition, enseignement, conseil, croyances, mentorat",
+    "type": "major",
+    "image_path": "pape.jpg"
+  },
+  {
+    "name": "L'Amoureux",
+    "meaning": "Choix, amour, harmonie, union, décisions importantes, équilibre",
+    "type": "major",
+    "image_path": "amoureux.jpg"
+  },
+  {
+    "name": "Le Chariot",
+    "meaning": "Victoire, détermination, contrôle, progression, volonté, succès",
+    "type": "major",
+    "image_path": "chariot.jpg"
+  },
+  {
+    "name": "La Justice",
+    "meaning": "Équilibre, vérité, honnêteté, cause et effet, équité, karma",
+    "type": "major",
+    "image_path": "justice.jpg"
+  },
+  {
+    "name": "L'Hermite",
+    "meaning": "Solitude, introspection, sagesse, conseil, recherche spirituelle",
+    "type": "major",
+    "image_path": "hermite.jpg"
+  },
+  {
+    "name": "La Roue de Fortune",
+    "meaning": "Changement, cycles, destin, opportunités, évolution, chance",
+    "type": "major",
+    "image_path": "roue_fortune.jpg"
+  },
+  {
+    "name": "La Force",
+    "meaning": "Courage, force intérieure, patience, maîtrise de soi, douceur",
+    "type": "major",
+    "image_path": "force.jpg"
+  },
+  {
+    "name": "Le Pendu",
+    "meaning": "Sacrifice, suspension, nouvelle perspective, lâcher prise, pause",
+    "type": "major",
+    "image_path": "pendu.jpg"
+  },
+  {
+    "name": "L'Arcane sans Nom",
+    "meaning": "Transformation profonde, changement radical, renaissance, métamorphose",
+    "type": "major",
+    "image_path": "arcane_sans_nom.jpg"
+  },
+  {
+    "name": "La Tempérance",
+    "meaning": "Équilibre, modération, patience, harmonie, guérison, mélange",
+    "type": "major",
+    "image_path": "temperance.jpg"
+  },
+  {
+    "name": "Le Diable",
+    "meaning": "Attachements, illusions, tentations, ombre, libération, prise de conscience",
+    "type": "major",
+    "image_path": "diable.jpg"
+  },
+  {
+    "name": "La Maison Dieu",
+    "meaning": "Bouleversement, révélation, libération, destruction créatrice, éveil",
+    "type": "major",
+    "image_path": "maison_dieu.jpg"
+  },
+  {
+    "name": "L'Étoile",
+    "meaning": "Espoir, inspiration, guérison, optimisme, foi, renouveau",
+    "type": "major",
+    "image_path": "etoile.jpg"
+  },
+  {
+    "name": "La Lune",
+    "meaning": "Intuition, illusions, rêves, mystère, peurs, imagination",
+    "type": "major",
+    "image_path": "lune.jpg"
+  },
+  {
+    "name": "Le Soleil",
+    "meaning": "Joie, succès, vitalité, bonheur, énergie positive, optimisme",
+    "type": "major",
+    "image_path": "soleil.jpg"
+  },
+  {
+    "name": "Le Jugement",
+    "meaning": "Renaissance, réveil spirituel, appel, transformation, libération",
+    "type": "major",
+    "image_path": "jugement.jpg"
+  },
+  {
+    "name": "Le Monde",
+    "meaning": "Accomplissement, voyage, unité, complétude, réussite, harmonie",
+    "type": "major",
+    "image_path": "monde.jpg"
+  },
+  {
+    "name": "Le Mat",
+    "meaning": "Liberté, aventure, innocence, nouveau départ, spontanéité, folie",
+    "type": "major",
+    "image_path": "mat.jpg"
+  },
+  {
+    "name": "As de Bâtons",
+    "meaning": "Nouveau projet, inspiration, créativité, potentiel, début d'entreprise",
+    "type": "minor",
+    "image_path": "as_batons.jpg"
+  },
+  {
+    "name": "Deux de Bâtons",
+    "meaning": "Choix, décision, équilibre, planification, partenariat",
+    "type": "minor",
+    "image_path": "deux_batons.jpg"
+  },
+  {
+    "name": "Trois de Bâtons",
+    "meaning": "Expansion, croissance, exploration, nouvelles opportunités",
+    "type": "minor",
+    "image_path": "trois_batons.jpg"
+  },
+  {
+    "name": "Quatre de Bâtons",
+    "meaning": "Célébration, harmonie, stabilité, fête, accomplissement",
+    "type": "minor",
+    "image_path": "quatre_batons.jpg"
+  },
+  {
+    "name": "Cinq de Bâtons",
+    "meaning": "Conflit, compétition, défi, rivalité, obstacles",
+    "type": "minor",
+    "image_path": "cinq_batons.jpg"
+  },
+  {
+    "name": "Six de Bâtons",
+    "meaning": "Victoire, succès, reconnaissance, progrès, confiance",
+    "type": "minor",
+    "image_path": "six_batons.jpg"
+  },
+  {
+    "name": "Sept de Bâtons",
+    "meaning": "Défense, persévérance, protection, résistance, courage",
+    "type": "minor",
+    "image_path": "sept_batons.jpg"
+  },
+  {
+    "name": "Huit de Bâtons",
+    "meaning": "Mouvement rapide, action, progrès, nouvelles, rapidité",
+    "type": "minor",
+    "image_path": "huit_batons.jpg"
+  },
+  {
+    "name": "Neuf de Bâtons",
+    "meaning": "Résilience, persévérance, défense, force intérieure, protection",
+    "type": "minor",
+    "image_path": "neuf_batons.jpg"
+  },
+  {
+    "name": "Dix de Bâtons",
+    "meaning": "Surcharge, responsabilités, fardeau, épuisement, obligations",
+    "type": "minor",
+    "image_path": "dix_batons.jpg"
+  },
+  {
+    "name": "Valet de Bâtons",
+    "meaning": "Nouveautés, exploration, enthousiasme, aventure, découverte",
+    "type": "minor",
+    "image_path": "valet_batons.jpg"
+  },
+  {
+    "name": "Cavalier de Bâtons",
+    "meaning": "Action, passion, énergie, voyage, nouvelles excitantes",
+    "type": "minor",
+    "image_path": "cavalier_batons.jpg"
+  },
+  {
+    "name": "Dame de Bâtons",
+    "meaning": "Indépendance, passion, créativité, détermination, charisme",
+    "type": "minor",
+    "image_path": "dame_batons.jpg"
+  },
+  {
+    "name": "Roi de Bâtons",
+    "meaning": "Leadership, passion, créativité, inspiration, charisme",
+    "type": "minor",
+    "image_path": "roi_batons.jpg"
+  },
+  {
+    "name": "As de Coupes",
+    "meaning": "Amour, émotions, intuition, créativité, nouvelles relations",
+    "type": "minor",
+    "image_path": "as_coupes.jpg"
+  },
+  {
+    "name": "Deux de Coupes",
+    "meaning": "Union, partenariat, amour, harmonie, choix émotionnel",
+    "type": "minor",
+    "image_path": "deux_coupes.jpg"
+  },
+  {
+    "name": "Trois de Coupes",
+    "meaning": "Célébration, amitié, joie, partage, bonheur",
+    "type": "minor",
+    "image_path": "trois_coupes.jpg"
+  },
+  {
+    "name": "Quatre de Coupes",
+    "meaning": "Mélancolie, ennui, apathie, opportunités manquées, retrait",
+    "type": "minor",
+    "image_path": "quatre_coupes.jpg"
+  },
+  {
+    "name": "Cinq de Coupes",
+    "meaning": "Perte, déception, tristesse, regrets, deuil",
+    "type": "minor",
+    "image_path": "cinq_coupes.jpg"
+  },
+  {
+    "name": "Six de Coupes",
+    "meaning": "Nostalgie, souvenirs, innocence, réconciliation, enfance",
+    "type": "minor",
+    "image_path": "six_coupes.jpg"
+  },
+  {
+    "name": "Sept de Coupes",
+    "meaning": "Choix, illusions, confusion, fantasmes, indécision",
+    "type": "minor",
+    "image_path": "sept_coupes.jpg"
+  },
+  {
+    "name": "Huit de Coupes",
+    "meaning": "Départ, abandon, recherche, changement, quête spirituelle",
+    "type": "minor",
+    "image_path": "huit_coupes.jpg"
+  },
+  {
+    "name": "Neuf de Coupes",
+    "meaning": "Satisfaction, contentement, accomplissement, bonheur, plénitude",
+    "type": "minor",
+    "image_path": "neuf_coupes.jpg"
+  },
+  {
+    "name": "Dix de Coupes",
+    "meaning": "Harmonie familiale, bonheur, amour, unité, plénitude émotionnelle",
+    "type": "minor",
+    "image_path": "dix_coupes.jpg"
+  },
+  {
+    "name": "Valet de Coupes",
+    "meaning": "Nouvelles émotionnelles, créativité, sensibilité, messages d'amour",
+    "type": "minor",
+    "image_path": "valet_coupes.jpg"
+  },
+  {
+    "name": "Cavalier de Coupes",
+    "meaning": "Proposition romantique, nouvelles émotionnelles, créativité, charme",
+    "type": "minor",
+    "image_path": "cavalier_coupes.jpg"
+  },
+  {
+    "name": "Dame de Coupes",
+    "meaning": "Intuition, empathie, créativité, émotions, soins",
+    "type": "minor",
+    "image_path": "dame_coupes.jpg"
+  },
+  {
+    "name": "Roi de Coupes",
+    "meaning": "Émotions, créativité, diplomatie, sagesse émotionnelle, compassion",
+    "type": "minor",
+    "image_path": "roi_coupes.jpg"
+  },
+  {
+    "name": "As d'Épées",
+    "meaning": "Clarté mentale, vérité, justice, nouvelles idées, percée",
+    "type": "minor",
+    "image_path": "as_epées.jpg"
+  },
+  {
+    "name": "Deux d'Épées",
+    "meaning": "Choix difficile, équilibre, décision, conflit intérieur, impasse",
+    "type": "minor",
+    "image_path": "deux_epées.jpg"
+  },
+  {
+    "name": "Trois d'Épées",
+    "meaning": "Douleur, chagrin, séparation, trahison, cœur brisé",
+    "type": "minor",
+    "image_path": "trois_epées.jpg"
+  },
+  {
+    "name": "Quatre d'Épées",
+    "meaning": "Repos, récupération, méditation, paix, retraite",
+    "type": "minor",
+    "image_path": "quatre_epées.jpg"
+  },
+  {
+    "name": "Cinq d'Épées",
+    "meaning": "Défaite, humiliation, conflit, perte, échec",
+    "type": "minor",
+    "image_path": "cinq_epées.jpg"
+  },
+  {
+    "name": "Six d'Épées",
+    "meaning": "Transition, changement, voyage, amélioration, guérison",
+    "type": "minor",
+    "image_path": "six_epées.jpg"
+  },
+  {
+    "name": "Sept d'Épées",
+    "meaning": "Tromperie, secret, vol, stratégie, manipulation",
+    "type": "minor",
+    "image_path": "sept_epées.jpg"
+  },
+  {
+    "name": "Huit d'Épées",
+    "meaning": "Piégé, limitation, impuissance, confusion, paralysie",
+    "type": "minor",
+    "image_path": "huit_epées.jpg"
+  },
+  {
+    "name": "Neuf d'Épées",
+    "meaning": "Anxiété, inquiétude, peur, cauchemars, stress",
+    "type": "minor",
+    "image_path": "neuf_epées.jpg"
+  },
+  {
+    "name": "Dix d'Épées",
+    "meaning": "Fin douloureuse, trahison, défaite, échec, douleur",
+    "type": "minor",
+    "image_path": "dix_epées.jpg"
+  },
+  {
+    "name": "Valet d'Épées",
+    "meaning": "Nouvelles idées, communication, curiosité, esprit vif, nouvelles",
+    "type": "minor",
+    "image_path": "valet_epées.jpg"
+  },
+  {
+    "name": "Cavalier d'Épées",
+    "meaning": "Action rapide, changement, nouvelles, impulsivité, courage",
+    "type": "minor",
+    "image_path": "cavalier_epées.jpg"
+  },
+  {
+    "name": "Dame d'Épées",
+    "meaning": "Intelligence, indépendance, franchise, clarté, vérité",
+    "type": "minor",
+    "image_path": "dame_epées.jpg"
+  },
+  {
+    "name": "Roi d'Épées",
+    "meaning": "Intelligence, autorité, vérité, justice, clarté mentale",
+    "type": "minor",
+    "image_path": "roi_epées.jpg"
+  },
+  {
+    "name": "As de Deniers",
+    "meaning": "Nouvelle opportunité financière, prospérité, abondance, début matériel",
+    "type": "minor",
+    "image_path": "as_deniers.jpg"
+  },
+  {
+    "name": "Deux de Deniers",
+    "meaning": "Équilibre, adaptation, changement, flexibilité, harmonie",
+    "type": "minor",
+    "image_path": "deux_deniers.jpg"
+  },
+  {
+    "name": "Trois de Deniers",
+    "meaning": "Travail d'équipe, collaboration, compétence, apprentissage, projet",
+    "type": "minor",
+    "image_path": "trois_deniers.jpg"
+  },
+  {
+    "name": "Quatre de Deniers",
+    "meaning": "Conservation, sécurité, avarice, protection, stabilité",
+    "type": "minor",
+    "image_path": "quatre_deniers.jpg"
+  },
+  {
+    "name": "Cinq de Deniers",
+    "meaning": "Pauvreté, difficultés, solitude, rejet, problèmes matériels",
+    "type": "minor",
+    "image_path": "cinq_deniers.jpg"
+  },
+  {
+    "name": "Six de Deniers",
+    "meaning": "Générosité, partage, don, aide, équilibre, réciprocité",
+    "type": "minor",
+    "image_path": "six_deniers.jpg"
+  },
+  {
+    "name": "Sept de Deniers",
+    "meaning": "Patience, persévérance, travail, investissement, croissance lente",
+    "type": "minor",
+    "image_path": "sept_deniers.jpg"
+  },
+  {
+    "name": "Huit de Deniers",
+    "meaning": "Apprentissage, développement, compétence, perfectionnement, travail",
+    "type": "minor",
+    "image_path": "huit_deniers.jpg"
+  },
+  {
+    "name": "Neuf de Deniers",
+    "meaning": "Luxe, prospérité, indépendance, accomplissement, confort",
+    "type": "minor",
+    "image_path": "neuf_deniers.jpg"
+  },
+  {
+    "name": "Dix de Deniers",
+    "meaning": "Famille, héritage, tradition, prospérité, stabilité familiale",
+    "type": "minor",
+    "image_path": "dix_deniers.jpg"
+  },
+  {
+    "name": "Valet de Deniers",
+    "meaning": "Nouvelles opportunités, apprentissage, curiosité, nouvelles idées",
+    "type": "minor",
+    "image_path": "valet_deniers.jpg"
+  },
+  {
+    "name": "Cavalier de Deniers",
+    "meaning": "Progrès matériel, nouvelles opportunités, travail, diligence",
+    "type": "minor",
+    "image_path": "cavalier_deniers.jpg"
+  },
+  {
+    "name": "Dame de Deniers",
+    "meaning": "Prospérité, abondance, générosité, sécurité, confort",
+    "type": "minor",
+    "image_path": "dame_deniers.jpg"
+  },
+  {
+    "name": "Roi de Deniers",
+    "meaning": "Prospérité, stabilité, réussite matérielle, leadership, sagesse",
+    "type": "minor",
+    "image_path": "roi_deniers.jpg"
+  }
+]
